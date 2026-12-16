@@ -1,0 +1,4 @@
+monitor_a,monitor_b,wilcoxon_stat,p_value
+energy,entropy,18.0,0.01507568359375
+energy,mahalanobis,0.0,6.103515625e-05
+entropy,mahalanobis,0.0,6.103515625e-05
